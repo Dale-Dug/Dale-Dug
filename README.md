@@ -17,4 +17,6 @@ Change the mix of two functions and a different pair of zeros can be the last to
 - **Classical de Bruijn–Newman constant:** The computer-assisted upper bound Λ ≤ 0.107964910079, using translated probes. [Paper](https://doi.org/10.5281/zenodo.24680236) · [Code and replay](https://github.com/Dale-Dug/de-bruijn-newman-0107965)
 - **With Michel Planat:** Certified collision exclusion and the bound Λ < 0.156821. [arXiv preprint](https://arxiv.org/abs/2611.06245) · [Companion repository](https://github.com/Dale-Dug/planat-raymond-collision-exclusion-0156821)
 
-The papers are preprints. The linked archives distinguish release checks and numerical replay from review of the full proofs. The manuscripts disclose the role of AI assistance.
+The classical positive bounds above are historical method archives. [Alpöge’s Lean-verified proof of the Riemann Hypothesis](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) implies Λ = 0 for the classical constant, using the known nonnegative lower bound. It does not settle the separate Q15 or Davenport–Heilbronn thresholds.
+
+The papers are preprints. The archives distinguish integrity checks and numerical replay from review of the full proofs. The [Hexagon disclosure for Peaks and Switches](https://hexagonmath.org/2612.00673v2) records primarily AI-generated text and human understanding of some parts.
