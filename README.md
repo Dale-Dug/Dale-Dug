@@ -1,16 +1,20 @@
-## Hi there 👋
+# Dale James Raymond
 
-<!--
-**Dale-Dug/Dale-Dug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent researcher in Melbourne, Australia. I work in analytic number theory, studying how zeros of zeta and related functions move under de Bruijn–Newman heat flow.
 
-Here are some ideas to get you started:
+[ORCID](https://orcid.org/0009-0001-1682-8529) · [Preprints on Hexagon](https://hexagonmath.org/users/user_d693cdce-a1df-4de9-bd96-3e42918d83b6)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Start here: Peaks and Switches
+
+Change the mix of two functions and a different pair of zeros can be the last to reach the critical line. This paper studies how that handover produces peaks and sharp corners in the heat threshold, using Epstein and Davenport–Heilbronn examples.
+
+[Read the paper](https://hexagonmath.org/2612.00673v2) · [Reader guide](https://zenodo.org/records/24962821/preview/Reader_Guide.md?include_deleted=0) · [Source and certificates](https://doi.org/10.5281/zenodo.24962821)
+
+## Selected research
+
+- **Epstein zeta (Q15):** A reported threshold of about 0.30527 for the principal Epstein zeta function of discriminant −15. [Paper](https://doi.org/10.5281/zenodo.24741562) · [Verification archive](https://github.com/Dale-Dug/de-bruijn-newman-q15) · [Catalogue C21b](https://teorth.github.io/optimizationproblems/constants/21b.html)
+- **Davenport–Heilbronn:** A reported threshold of about 0.23061 in the same heat convention. [Revised paper](https://doi.org/10.5281/zenodo.24926720) · [Verification archive](https://github.com/Dale-Dug/de-bruijn-newman-davenport-heilbronn) · [Catalogue C21c](https://teorth.github.io/optimizationproblems/constants/21c.html)
+- **Classical de Bruijn–Newman constant:** The computer-assisted upper bound Λ ≤ 0.107964910079, using translated probes. [Paper](https://doi.org/10.5281/zenodo.24680236) · [Code and replay](https://github.com/Dale-Dug/de-bruijn-newman-0107965)
+- **With Michel Planat:** Certified collision exclusion and the bound Λ < 0.156821. [arXiv preprint](https://arxiv.org/abs/2611.06245) · [Companion repository](https://github.com/Dale-Dug/planat-raymond-collision-exclusion-0156821)
+
+The papers are preprints. The linked archives distinguish release checks and numerical replay from review of the full proofs. The manuscripts disclose the role of AI assistance.
