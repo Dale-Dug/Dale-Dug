@@ -30,6 +30,12 @@ The preprint reports a threshold near **0.23061** in the paper's wide heat norma
 
 [Revised paper](https://doi.org/10.5281/zenodo.24926720) · [Code and certificates](https://github.com/Dale-Dug/de-bruijn-newman-davenport-heilbronn) · [Catalogue C21c](https://teorth.github.io/optimizationproblems/constants/21c.html)
 
+### 5. A critical-chaos limit for heat-evolved CUE zeros
+
+The preprint studies the fraction of zeros of heat-evolved random unitary characteristic polynomials that remain on the unit circle. It develops a critical multiplicative-chaos limit and a large-heat survival law; the proposed explicit constant remains conjectural, and the Riemann xi application assumes RH and full GUE point-process convergence.
+
+[Paper and full archive](https://doi.org/10.5281/zenodo.25753049) · [Source and reproducibility companion](https://github.com/Dale-Dug/critical-chaos-cue-zeros)
+
 ## Independent developments and verification
 
 Other researchers have extended selected numerical lower bounds for Q15 and Davenport–Heilbronn, and part of the Q15 work has been adapted into [Lean formalisation](https://github.com/teorth/optimizationproblems/pull/1493). These are distinct from independent verification of the global upper-bound proofs. The [Q15](https://teorth.github.io/optimizationproblems/constants/21b.html) and [Davenport–Heilbronn](https://teorth.github.io/optimizationproblems/constants/21c.html) catalogue entries track the evolving bounds and verification status.
