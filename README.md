@@ -30,11 +30,11 @@ The preprint reports a threshold near **0.23061** in the paper's wide heat norma
 
 [Revised paper](https://doi.org/10.5281/zenodo.24926720) · [Code and certificates](https://github.com/Dale-Dug/de-bruijn-newman-davenport-heilbronn) · [Catalogue C21c](https://teorth.github.io/optimizationproblems/constants/21c.html)
 
-### 5. A critical-chaos limit for heat-evolved CUE zeros
+### 5. Gaussian chaos and Jacobi spectral measures match exactly for every β > 0
 
-The preprint studies the fraction of zeros of heat-evolved random unitary characteristic polynomials that remain on the unit circle. It develops a critical multiplicative-chaos limit and a large-heat survival law; the proposed explicit constant remains conjectural, and the Riemann xi application assumes RH and full GUE point-process convergence.
+Version 2 reports an exact correspondence between Gaussian-window chaos and Jacobi spectral measures for every positive β, together with Toda equilibrium and local zero geometry. It derives the sequential large-heat CUE survival constant √π/2. The circular β-ensemble extension remains conjectural; the Riemann xi application assumes full local GUE point-process convergence.
 
-[Paper and full archive](https://doi.org/10.5281/zenodo.25753049) · [Source and reproducibility companion](https://github.com/Dale-Dug/critical-chaos-cue-zeros)
+[Version 2 paper and full archive](https://doi.org/10.5281/zenodo.25782660) · [Source and reproducibility companion](https://github.com/Dale-Dug/critical-chaos-cue-zeros)
 
 ## Independent developments and verification
 
@@ -55,4 +55,4 @@ I publish preprints with source code, computational certificates and instruction
 
 Integrity checks and numerical replays are not substitutes for independent review of full proofs.
 
-**Research interests:** de Bruijn–Newman constants · Epstein zeta functions · Davenport–Heilbronn function · heat flow · validated numerics · computer-assisted proofs · optimal recovery · general relativity · mathematical physics.
+**Research interests:** de Bruijn–Newman constants · Epstein zeta functions · Davenport–Heilbronn function · heat flow · random matrix theory · Gaussian multiplicative chaos · Jacobi spectral measures · validated numerics · computer-assisted proofs · optimal recovery · general relativity · mathematical physics.
