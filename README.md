@@ -10,7 +10,7 @@ Independent researcher based in Melbourne, Australia, working in **analytic numb
 
 Version 2 reports an exact correspondence between Gaussian-window chaos and Jacobi spectral measures for every positive β, together with Toda equilibrium and local zero geometry. It derives the sequential large-heat CUE survival constant √π/2. The circular β-ensemble extension remains conjectural; the Riemann xi application assumes full local GUE point-process convergence.
 
-[Version 2 paper and full archive](https://doi.org/10.5281/zenodo.25782660) · [Source and reproducibility companion](https://github.com/Dale-Dug/critical-chaos-cue-zeros)
+[Version 2 paper and full archive](https://doi.org/10.5281/zenodo.25782660) · [Read on Hexagon](https://hexagonmath.org/2612.11253v2) · [Source and reproducibility companion](https://github.com/Dale-Dug/critical-chaos-cue-zeros)
 
 ### 2. Peaks and switches in the Epstein and Davenport–Heilbronn heat pencils
 
