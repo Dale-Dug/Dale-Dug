@@ -1,22 +1,22 @@
 # Dale James Raymond
 
-Independent researcher based in Melbourne, Australia, working in **analytic number theory and mathematical physics**. I study how zeros of mathematical functions move under heat flow, and what clock measurements can reveal about spacetime curvature.
+Independent researcher based in Melbourne, Australia, working in **analytic number theory and mathematical physics**. My research explores random matrix theory and Gaussian multiplicative chaos, how zeros move under heat flow, and what clock measurements can reveal about spacetime curvature.
 
 [ORCID](https://orcid.org/0009-0001-1682-8529) · [Preprints on Hexagon](https://hexagonmath.org/users/user_d693cdce-a1df-4de9-bd96-3e42918d83b6)
 
 ## Featured research
 
-### 1. Peaks and switches in the Epstein and Davenport–Heilbronn heat pencils
+### 1. Gaussian chaos and Jacobi spectral measures match exactly for every β > 0
+
+Version 2 reports an exact correspondence between Gaussian-window chaos and Jacobi spectral measures for every positive β, together with Toda equilibrium and local zero geometry. It derives the sequential large-heat CUE survival constant √π/2. The circular β-ensemble extension remains conjectural; the Riemann xi application assumes full local GUE point-process convergence.
+
+[Version 2 paper and full archive](https://doi.org/10.5281/zenodo.25782660) · [Source and reproducibility companion](https://github.com/Dale-Dug/critical-chaos-cue-zeros)
+
+### 2. Peaks and switches in the Epstein and Davenport–Heilbronn heat pencils
 
 Change the mix of two functions and a different pair of zeros can be the last to reach the critical line. This preprint investigates how that handover produces peaks and sharp corners in the heat threshold.
 
 [Paper and certificates](https://doi.org/10.5281/zenodo.24962821) · [Read on Hexagon](https://hexagonmath.org/2612.00673v2) · [Reader guide](https://zenodo.org/records/24962821/preview/Reader_Guide.md?include_deleted=0) · [Companion repository](https://github.com/Dale-Dug/de-bruijn-newman-q15#companion-paper-peaks-and-switches-in-the-epstein-and-davenportheilbronn-heat-pencils)
-
-### 2. A fourth-root law for tidal recovery from clocks
-
-Four sharp cases and a fixed class without a limit. The preprint examines the best possible accuracy of recovering tidal curvature from noisy clock timestamps in specified classes of vacuum spacetime. In the four settings, a sixteenfold reduction in timing error asymptotically halves the leading worst-case recovery error.
-
-[Paper and archive](https://doi.org/10.5281/zenodo.25651887) · [Read on Hexagon](https://hexagonmath.org/2612.08324v1) · [Source and symbolic replay](https://github.com/Dale-Dug/fourth-root-law-tidal-recovery)
 
 ### 3. An exact positive de Bruijn–Newman constant for an Epstein zeta function
 
@@ -30,11 +30,11 @@ The preprint reports a threshold near **0.23061** in the paper's wide heat norma
 
 [Revised paper](https://doi.org/10.5281/zenodo.24926720) · [Code and certificates](https://github.com/Dale-Dug/de-bruijn-newman-davenport-heilbronn) · [Catalogue C21c](https://teorth.github.io/optimizationproblems/constants/21c.html)
 
-### 5. Gaussian chaos and Jacobi spectral measures match exactly for every β > 0
+### 5. A fourth-root law for tidal recovery from clocks
 
-Version 2 reports an exact correspondence between Gaussian-window chaos and Jacobi spectral measures for every positive β, together with Toda equilibrium and local zero geometry. It derives the sequential large-heat CUE survival constant √π/2. The circular β-ensemble extension remains conjectural; the Riemann xi application assumes full local GUE point-process convergence.
+Four sharp cases and a fixed class without a limit. The preprint examines the best possible accuracy of recovering tidal curvature from noisy clock timestamps in specified classes of vacuum spacetime. In the four settings, a sixteenfold reduction in timing error asymptotically halves the leading worst-case recovery error.
 
-[Version 2 paper and full archive](https://doi.org/10.5281/zenodo.25782660) · [Source and reproducibility companion](https://github.com/Dale-Dug/critical-chaos-cue-zeros)
+[Paper and archive](https://doi.org/10.5281/zenodo.25651887) · [Read on Hexagon](https://hexagonmath.org/2612.08324v1) · [Source and symbolic replay](https://github.com/Dale-Dug/fourth-root-law-tidal-recovery)
 
 ## Independent developments and verification
 
